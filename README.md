@@ -78,43 +78,35 @@ The workflow includes:
 ```
 IPL-Performance-Analytics/
 │
-├── Data/
-│   ├── clean_matches.csv
-│   ├── clean_deliveries.csv
-│
-├── Python/
-│   └── IPL_Data_Preprocessing.ipynb
-│
 ├── Dashboard/
 │   └── IPL Performance Analytics Dashboard.pbix
 │
-├── Images/
-│   ├── overview.png
-│   ├── player_performance.png
-│   └── match_insights.png
+├── Data/
+│   ├── Raw/
+│   │   ├── matches.csv
+│   │   └── deliveries.csv
+│   │
+│   └── Processed/
+│       ├── clean_matches.csv
+│       ├── clean_deliveries.csv
+│       
 │
-└── README.md
+│
+├── Python/
+│   ├── analysis.py
+│   ├── data_cleaning.py
+│   ├── data_understanding.py
+│   ├── eda.py
+│   └── python_sql.py
+│
+├── README.md
 ```
 
 ---
 
 ## 📷 Dashboard Preview
 
-### Tournament Overview
 
-*Add Screenshot Here*
-
----
-
-### Player Performance Analysis
-
-*Add Screenshot Here*
-
----
-
-### Match Insights
-
-*Add Screenshot Here*
 
 ---
 
